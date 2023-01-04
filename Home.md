@@ -5,11 +5,11 @@ all thanks to a simple Config.YAML file!
 
 ## Getting Started
 
-To get started with LabUtil-Inventories, you will need to select a SubFolder which contains the inventories YAML files.
+To get started with LabUtil-Inventories, you will need to select a res/SubFolder which contains the inventories YAML files.
 To do that, use the following code inside your ```onEnable()``` method:
 
 ```java 
-new InvData("inventories", new String[]{"inventoryNameOne", "inventoryNameTwo"}, this).load();
+new InvData("subFolder", new String[]{"inventoryNameOne", "inventoryNameTwo"}, this).load();
 ```
 <i>Inventory names have to be the same as the YAML file name.</i>
 
@@ -33,7 +33,7 @@ To use LabUtil-Inventories in your project, add the following dependency to your
 <dependency>
   <groupId>com.github.MichealsLab</groupId>
   <artifactId>LabUtil-Inventories</artifactId>
-  <version>VERSION-TAG</version>
+  <version>RELEASE-VERSION</version>
 </dependency>
 ```
 
@@ -84,3 +84,4 @@ License
 
 
 I hope this helps! Let me know if you have any questions or need further assistance.
+YAML Config guide is <b>[here](https://github.com/MichealsLab/LabUtil-Inventories/wiki/Wiki---YAML-Config-Inventories)</b>!
