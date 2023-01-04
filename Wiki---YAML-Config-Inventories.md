@@ -1,7 +1,7 @@
 ## Introduction
 
 This library is based on YAMLs files to generate a CustomInventory.
-Here's explained how to create them.
+Here's explained how to create them and use them.
 
 ## Pre-requisites
 
