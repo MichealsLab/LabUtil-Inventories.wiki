@@ -1,7 +1,7 @@
 ## Introduction
 
 LabUtil-Inventories is a library that allows you to create custom inventory interfaces with custom actions and events for each item, as well as translatable placeholders for display names and lores. LabUtil-Inventories also supports open and close events for the inventory as a whole
-all thanks to a simple Config.YAML file!
+all thanks to a simple Config.YAML file (<b>[guide](https://github.com/MichealsLab/LabUtil-Inventories/wiki/Wiki---YAML-Config-Inventories)</b>)!
 
 ## Getting Started
 
@@ -80,8 +80,5 @@ public void onClick(InventoryClickEvent event) {
 ## Contributing
 
 We welcome contributions to LabUtil-Inventories! If you have an idea for a new feature or have found a bug, please open an issue on the [GitHub repository issues page](https://github.com/MichealsLab/LabUtil-Inventories/issues).
-License
-
 
 I hope this helps! Let me know if you have any questions or need further assistance.
-YAML Config guide is <b>[here](https://github.com/MichealsLab/LabUtil-Inventories/wiki/Wiki---YAML-Config-Inventories)</b>!
